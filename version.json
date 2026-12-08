@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "1.0.1",
-  "apkUrl": "https://aufesta.com/dl/en/fanyun-en-1.0.1-20261129-1312.apk",
-  "notes": "Settings \u2192 About: a new Update button appears beside the version number when a newer build is available; 113 dictionary additions; suggestion-ring and card visual fixes.",
+  "versionCode": 14,
+  "versionName": "1.0.2",
+  "apkUrl": "https://aufesta.com/dl/en/fanyun-en-1.0.2-20261208-1418.apk",
+  "notes": "Version 1.0.2: refined flat suggestion-ring rendering and smoother share QR rendering.",
   "ad": {
     "enabled": false,
     "title": "Sponsored",
